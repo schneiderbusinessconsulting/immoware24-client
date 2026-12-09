@@ -1,0 +1,23 @@
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Real data must never be committed
+exports/
+camt/
+*.supa
+*.xlsx
+*.csv
+*.html
+!tests/**/*.html
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
